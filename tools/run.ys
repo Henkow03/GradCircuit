@@ -1,0 +1,4 @@
+read_verilog ../data/input.v
+hierarchy -top circuit
+
+write_json ../data/output.json
